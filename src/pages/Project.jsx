@@ -1,7 +1,7 @@
 import "../styles/project.css"
 import {ProjectCarousel} from "../componants/Projects/ProjectCarousel.jsx";
 import {ProjectPreview} from "../componants/Projects/ProjectPreview.jsx";
-import {useRef} from "react";
+import {useEffect, useRef} from "react";
 import {useGSAP} from "@gsap/react";
 import {gsap} from "gsap";
 import {NavLink} from "react-router-dom";
@@ -30,7 +30,6 @@ export function Index() {
             duration: 0.8
         })
     }, { scope: container });
-
     return <div className="toto" ref={container}>
         <nav className="navbar">
             <a>EPI Studio</a>

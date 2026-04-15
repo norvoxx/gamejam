@@ -1,4 +1,4 @@
-import {useState} from "react";
+import {useEffect, useState} from "react";
 import {motion,AnimatePresence} from "framer-motion";
 export function ProjectCarousel(){
 
@@ -8,6 +8,13 @@ export function ProjectCarousel(){
         {url:"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/ss_4b0f0222341b64a37114033aca9994551f27c161.1920x1080.jpg?t=1714089525"}
     ]
     const [imgSelect,setImgSelect] = useState(0);
+    useEffect(()=>{
+        const timer = setInterval(()=>{
+            setImgSelect((imgSelect+1)%imgList.length);
+        },5000)
+        return () => clearInterval(timer);
+    })
+
     return <>
         <motion.div initial={{opacity:0}} animate={{opacity:1}} className="projects-header-imgs">
             <div className="header-img">

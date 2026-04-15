@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import {useToggle} from "../hooks/useToggle.js";
-import {motion} from "framer-motion";
+    import {motion} from "framer-motion";
 /**
  *
  * @param param0
